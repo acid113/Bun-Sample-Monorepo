@@ -1,4 +1,4 @@
-# Cocompetence Monorepo
+# Sample Bun Monorepo
 
 A modern authentication system built with Next.js, Better Auth, and a monorepo architecture using Bun workspaces.
 
