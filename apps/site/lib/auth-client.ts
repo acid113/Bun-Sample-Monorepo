@@ -1,3 +1,4 @@
+// TODO: Fix the better-auth url
 import { createAuthClient } from "better-auth/react";
 // import { env } from '@repo/env';
 

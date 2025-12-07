@@ -1,3 +1,4 @@
+// TODO: Fix the redis url
 import { createClient } from "redis";
 import type { RedisClientType } from "redis";
 // import { env } from "@repo/env";
